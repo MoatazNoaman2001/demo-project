@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "com.example.guessinggame.proto";
+option java_multiple_files = true;
+
+message GameStats {
+  int32 total_games = 1;
+  int32 total_wins = 2;
+  int32 total_losses = 3;
+  int32 best_score = 4;  // Lowest number of attempts to win
+  int32 current_streak = 5;
+  int32 longest_streak = 6;
+  int64 last_played_timestamp = 7;
+}
